@@ -1,0 +1,5 @@
+I’ve always wanted to know how to create a moving pattern in which the objects are constantly changing their shapes (mostly in an aesthetically pleasing way). It could be basic geometric forms or common objects that continue to have different forms, rotations, moving directions, etc. Given that I didn’t have any experience in coding, I am assuming that it involves a lot of coding in shapes and defining the range of variables that control those shapes and patterns. I am still researching and learning how these works are done, but here are some of the art work I’ve seen or I’ve come across while learning this topic.
+
+1. I saw the programmed wall art by Casey Reas at the Whitney Museum of American Art (audio guide #611) https://whitney.org/audio-guides/1988?language=english&type=general&night=false&stop=7 
+2. Here is another programmed project by Casey Reas et al.: https://whitney.org/exhibitions/software-structures 
+3. I found an example of leaves pattern on Processing’s archives! http://reinoudvanlaar.nl/project/leavespattern/ 
